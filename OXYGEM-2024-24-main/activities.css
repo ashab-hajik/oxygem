@@ -1,0 +1,358 @@
+/* ===== ACTIVITIES PAGE STYLES ===== */
+
+/* CLUBS SECTION */
+
+.clubs-section {
+    padding: 60px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.clubs-title {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 40px;
+    color: var(--primary);
+}
+
+/* Container */
+
+.clubs-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    margin-bottom: 60px;
+}
+
+/* Card */
+
+.club-card {
+    background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+    color: white;
+    padding: 40px 25px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(30, 58, 138, 0.2);
+    transition: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+    animation: fadeInUp 0.6s ease;
+    border: 2px solid transparent;
+}
+
+/* Hover animation */
+
+.club-card:hover {
+    transform: translateY(-12px) scale(1.05);
+    box-shadow: 0 20px 50px rgba(56, 189, 248, 0.3);
+    border-color: rgba(56, 189, 248, 0.5);
+}
+
+/* Title */
+
+.club-card h3 {
+    font-size: 22px;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+/* Text */
+
+.club-card p {
+    font-size: 15px;
+    opacity: 0.95;
+    line-height: 1.6;
+}
+
+/* Glow animation */
+
+.club-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(120deg,
+            transparent,
+            rgba(255, 255, 255, 0.2),
+            transparent);
+    transition: 0.6s;
+}
+
+.club-card:hover::before {
+    left: 100%;
+}
+
+
+.itclub-section {
+    padding: 40px 8%;
+}
+
+/* CARD */
+
+.itclub-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    margin-bottom: 25px;
+}
+
+/* FLEX LAYOUT */
+
+.itclub-content {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+/* TWO IMAGES */
+
+.itclub-images {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.itclub-images img {
+    width: 250px;
+    border-radius: 10px;
+}
+
+/* SINGLE IMAGE */
+
+.itclub-main-img {
+    width: 300px;
+    border-radius: 10px;
+}
+
+/* TEXT */
+
+.itclub-text {
+    flex: 1;
+    line-height: 1.7;
+}
+
+.itclub-date {
+    color: #555;
+    margin-bottom: 10px;
+}
+
+
+.eco-club-section {
+    padding: 40px 8%;
+}
+
+.eco-card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    margin-bottom: 25px;
+    transition: 0.3s;
+}
+
+.eco-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 22px rgba(0, 0, 0, 0.15);
+}
+
+.eco-content {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.eco-images {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.eco-images img {
+    width: 260px;
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+.eco-text {
+    flex: 1;
+    line-height: 1.7;
+}
+
+.eco-date {
+    color: #666;
+    margin-bottom: 12px;
+    font-style: italic;
+}
+
+/* mobile */
+@media(max-width:768px) {
+
+    .eco-content {
+        flex-direction: column;
+    }
+
+    .eco-images img {
+        width: 100%;
+    }
+
+}
+
+
+.image-card-section {
+    padding: 40px 8%;
+}
+
+.image-card-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.image-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+    transition: 0.3s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+}
+
+.image-card img {
+    width: 100%;
+    height: auto;
+    /* allow full height */
+    object-fit: contain;
+    /* show full image */
+    display: block;
+}
+
+/* hover animation */
+.image-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.25);
+}
+
+
+.image-card-section {
+    padding: 40px 8%;
+}
+
+.image-card-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.image-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+    transition: 0.3s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+}
+
+.image-card img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+/* hover animation */
+.image-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.25);
+}
+
+
+.ai-section {
+    padding: 40px 8%;
+}
+
+.ai-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 30px;
+}
+
+/* card */
+
+.ai-card {
+    background: white;
+    border-radius: 15px;
+    padding: 15px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.3s;
+}
+
+/* image */
+
+.ai-card img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    object-fit: contain;
+}
+
+/* hover animation */
+
+.ai-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* dark mode */
+
+.dark-mode .ai-card {
+    background: #1e1e1e;
+}
+
+
+.image-card-section {
+    padding: 40px 8%;
+}
+
+.image-card-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.image-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+    transition: 0.3s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+}
+
+.image-card img {
+    width: 100%;
+    height: auto;
+    /* allow full height */
+    object-fit: contain;
+    /* show full image */
+    display: block;
+}
+
+/* hover animation */
+.image-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.25);
+}
